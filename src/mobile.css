@@ -1,0 +1,817 @@
+
+/* ==========================================
+   EXILED UTOPIA
+   PREMIUM MOBILE EXPERIENCE
+========================================== */
+
+.mobile-bottom-nav {
+  display: none;
+}
+
+/* ==========================================
+   MOBILE DEVICES
+========================================== */
+
+@media screen and (max-width: 768px) {
+
+  html {
+    scroll-padding-top: 75px;
+  }
+
+  body {
+    overflow-x: hidden;
+    padding-bottom: calc(76px + env(safe-area-inset-bottom));
+  }
+
+  #root {
+    width: 100%;
+    overflow-x: clip;
+  }
+
+  .section,
+  .artist-section,
+  .hero {
+    scroll-margin-top: 0;
+  }
+
+  /* NAVIGATION */
+
+  .navbar {
+    min-height: 70px;
+    padding: 15px 5%;
+    background: rgba(12, 12, 12, 0.96);
+    backdrop-filter: blur(20px);
+    gap: 12px;
+  }
+
+  .brand {
+    font-size: 27px;
+    letter-spacing: -0.5px;
+  }
+
+  .brand small {
+    font-size: 7px;
+    letter-spacing: 1.5px;
+    margin-top: 6px;
+  }
+
+  .menu-toggle {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid #35312b;
+    border-radius: 50%;
+    color: var(--primary);
+  }
+
+  .nav-links.active {
+    padding: 25px 6%;
+    gap: 0;
+    background: #111110;
+    box-shadow: 0 25px 50px #0008;
+  }
+
+  .nav-links a {
+    width: 100%;
+    padding: 20px 0;
+    border-bottom: 1px solid #292929;
+    font-size: 14px;
+    letter-spacing: 2px;
+  }
+
+  /* CINEMATIC MOBILE HERO */
+
+  .hero {
+    min-height: calc(100svh - 70px);
+    display: flex;
+    align-items: flex-end;
+    padding: 200px 6% 65px;
+    isolation: isolate;
+  }
+
+  .hero-image {
+    background-position: center 55%;
+    background-size: cover;
+    animation: mobileHeroZoom 22s ease-in-out infinite alternate;
+  }
+
+  @keyframes mobileHeroZoom {
+    from {
+      transform: scale(1);
+    }
+
+    to {
+      transform: scale(1.06);
+    }
+  }
+
+  .hero-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(12, 12, 12, 0.02) 0%,
+      rgba(12, 12, 12, 0.08) 20%,
+      rgba(12, 12, 12, 0.35) 38%,
+      rgba(12, 12, 12, 0.88) 68%,
+      #0c0c0c 100%
+    );
+  }
+
+  .hero-grain {
+    opacity: 0.035;
+  }
+
+  .hero-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .hero-content .eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.8px;
+    line-height: 1.9;
+  }
+
+  .hero-title {
+    font-size: clamp(65px, 21vw, 145px);
+    line-height: 0.82;
+    letter-spacing: -1.5px;
+    margin: 22px 0;
+  }
+
+  .hero-title span {
+    -webkit-text-stroke: 1.4px var(--primary);
+  }
+
+  .hero-divider {
+    width: 55px;
+    height: 3px;
+    margin: 22px 0;
+  }
+
+  .hero-tagline {
+    font-size: clamp(22px, 6vw, 32px);
+    line-height: 1.3;
+  }
+
+  .hero-description {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #c0bbb1;
+    margin-top: 15px;
+    max-width: 100%;
+  }
+
+  .hero-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    width: 100%;
+    margin-top: 25px;
+  }
+
+  .btn-primary,
+  .btn-outline {
+    width: 100%;
+    min-height: 52px;
+    padding: 16px;
+    font-size: 11px;
+    letter-spacing: 1.4px;
+    border-radius: 3px;
+  }
+
+  .hero-credit {
+    display: none;
+  }
+
+  .scroll-indicator {
+    bottom: 18px;
+    left: calc(50% - 10px);
+  }
+
+  /* ANIMATED ROCK BANNER */
+
+  .marquee {
+    padding: 12px 0;
+  }
+
+  .marquee span {
+    font-size: 23px;
+    letter-spacing: 2px;
+  }
+
+  .marquee-group {
+    gap: 25px;
+    padding-right: 25px;
+  }
+
+  .marquee-track {
+    animation-duration: 22s;
+  }
+
+  /* SECTION TYPOGRAPHY */
+
+  .section {
+    padding: 65px 5%;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .section-heading > div {
+    min-width: 0;
+  }
+
+  .section-heading h2,
+  .artist-content h2 {
+    font-size: clamp(43px, 12vw, 78px);
+    line-height: 0.95;
+    letter-spacing: -0.5px;
+    margin-top: 12px;
+  }
+
+  .section-heading h2 span {
+    display: block;
+  }
+
+  .section-heading > svg {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+  }
+
+  .section-description {
+    font-size: 14px;
+    line-height: 1.85;
+    margin: 20px 0 30px;
+  }
+
+  /* LITERARY ARCHIVE */
+
+  .poetry-section {
+    background: radial-gradient(
+      ellipse at top right,
+      #211b14,
+      #0c0c0c 55%
+    );
+  }
+
+  .poetry-quote {
+    margin: 25px 0 35px;
+    padding: 25px 20px;
+    border-left: 2px solid var(--accent);
+    border-radius: 0 5px 5px 0;
+  }
+
+  .poetry-quote blockquote {
+    font-size: 23px;
+    line-height: 1.65;
+    margin: 20px 0;
+  }
+
+  .archive-toolbar {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+  }
+
+  .poetry-filters {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 7px;
+  }
+
+  .filter {
+    padding: 12px 6px;
+    min-height: 44px;
+    font-size: 10px;
+    letter-spacing: 0.5px;
+    border-radius: 3px;
+  }
+
+  .poetry-search {
+    min-height: 50px;
+    width: 100%;
+    border-radius: 4px;
+  }
+
+  .poetry-search input {
+    width: 100%;
+    min-width: 0;
+    font-size: 16px;
+  }
+
+  .archive-count {
+    font-size: 10px;
+    margin-bottom: 15px;
+  }
+
+  .poetry-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .poetry-card {
+    width: 100%;
+    min-height: 250px;
+    padding: 24px;
+    border-radius: 6px;
+    background: linear-gradient(
+      135deg,
+      #1b1915,
+      #121212
+    );
+  }
+
+  .poetry-card-top {
+    justify-content: flex-end;
+  }
+
+  .poetry-card-top svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .poetry-card h3 {
+    font-size: 34px;
+    margin: 10px 0 18px;
+  }
+
+  .poetry-card h3.bengali {
+    font-size: 27px;
+    line-height: 1.6;
+  }
+
+  .poetry-card > p {
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 24px;
+  }
+
+  .poetry-card-bottom {
+    padding-top: 18px;
+  }
+
+  .poetry-card-bottom span {
+    font-size: 10px;
+    letter-spacing: 1.6px;
+  }
+
+  .musical-label {
+    font-size: 10px;
+  }
+
+  /* IMMERSIVE POETRY READER */
+
+  .poem-dialog {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    max-width: 100%;
+    height: 100dvh;
+    max-height: 100dvh;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    background: #181610;
+    overscroll-behavior: contain;
+  }
+
+  .reader-header {
+    padding: 14px 20px;
+    padding-top: max(14px, env(safe-area-inset-top));
+    min-height: 65px;
+  }
+
+  .reader-header span {
+    font-size: 9px;
+    letter-spacing: 1.3px;
+  }
+
+  .reader-header button {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+  }
+
+  .reader-content {
+    padding: 35px 6% 65px;
+  }
+
+  .reader-content h2 {
+    font-size: 44px;
+    line-height: 1.15;
+  }
+
+  .reader-content h2.bengali {
+    font-size: 32px;
+    line-height: 1.6;
+  }
+
+  .reader-author {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .reader-divider {
+    margin: 25px 0 35px;
+  }
+
+  .poem-body {
+    font-size: 18px;
+    line-height: 2;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+
+  .poem-body.bengali {
+    font-size: 18px;
+    line-height: 2.3;
+  }
+
+  .poem-music {
+    padding: 20px 16px;
+    gap: 12px;
+    border-radius: 5px;
+  }
+
+  .poem-music h3 {
+    font-size: 26px;
+  }
+
+  /* STRUM WITH SOUMIK */
+
+  .music-section {
+    background: #10110f;
+  }
+
+  .music-intro {
+    display: grid;
+    grid-template-columns: 95px minmax(0, 1fr);
+    gap: 18px;
+    padding: 18px;
+    margin: 30px 0;
+    border-radius: 6px;
+    align-items: center;
+  }
+
+  .music-intro img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 3px;
+  }
+
+  .music-intro .eyebrow {
+    font-size: 8px;
+    letter-spacing: 1.2px;
+  }
+
+  .music-intro h3 {
+    font-size: 27px;
+    line-height: 1;
+    margin: 10px 0;
+  }
+
+  .music-intro p:not(.eyebrow) {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .music-intro span {
+    font-size: 9px;
+    letter-spacing: 1px;
+    margin-top: 15px;
+  }
+
+  .video-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .video-card {
+    border-radius: 7px;
+    background: #171715;
+  }
+
+  .video-thumbnail {
+    aspect-ratio: 16 / 9;
+  }
+
+  .video-thumbnail img {
+    filter: brightness(0.9) saturate(0.9);
+  }
+
+  .video-type {
+    top: 12px;
+    left: 12px;
+    padding: 7px 9px;
+    font-size: 9px;
+    border-radius: 3px;
+  }
+
+  .play-button {
+    width: 56px;
+    height: 56px;
+    box-shadow: 0 5px 25px #0007;
+  }
+
+  .video-info {
+    padding: 20px;
+  }
+
+  .video-info h3 {
+    font-size: 31px;
+  }
+
+  .video-info p {
+    font-size: 14px;
+  }
+
+  .video-info small {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+
+  .external-link {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border: 1px solid #423b2d;
+    border-radius: 50%;
+  }
+
+  /* SWIPEABLE LIVE PERFORMANCE GALLERY */
+
+  .live-grid {
+    display: grid;
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 84%;
+    gap: 15px;
+    overflow-x: auto;
+    padding-bottom: 20px;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-inline: contain;
+    scrollbar-width: thin;
+    scrollbar-color: #b95636 #171717;
+  }
+
+  .live-grid .video-card {
+    scroll-snap-align: start;
+    min-width: 0;
+  }
+
+  .live-grid .video-thumbnail {
+    aspect-ratio: 4 / 5;
+  }
+
+  .live-grid .video-info h3 {
+    font-size: 27px;
+  }
+
+  /* VIDEO PLAYER */
+
+  .video-modal {
+    padding: 15px;
+    z-index: 9999;
+  }
+
+  .video-modal-content {
+    width: 100%;
+  }
+
+  .vertical-video {
+    width: min(100%, 40dvh);
+  }
+
+  .modal-close {
+    top: -55px;
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #242424;
+  }
+
+  /* ARTIST PROFILE */
+
+  .artist-section {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .artist-image {
+    position: relative;
+    height: 460px;
+    max-height: 65svh;
+  }
+
+  .artist-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 65%;
+  }
+
+  .artist-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      transparent 65%,
+      #171713 100%
+    );
+    pointer-events: none;
+  }
+
+  .artist-content {
+    padding: 35px 6% 60px;
+  }
+
+  .artist-content h2 {
+    font-size: clamp(55px, 15vw, 85px);
+  }
+
+  .artist-content h3 {
+    font-size: 25px;
+    line-height: 1.3;
+    margin: 20px 0;
+  }
+
+  .artist-content p:not(.eyebrow) {
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  /* PREMIUM FOOTER */
+
+  .footer {
+    padding: 55px 6% 30px;
+  }
+
+  .footer-top {
+    gap: 30px;
+    padding-bottom: 30px;
+  }
+
+  .footer h2 {
+    font-size: clamp(55px, 14vw, 90px);
+    line-height: 0.9;
+  }
+
+  .footer-top p:not(.eyebrow) {
+    font-size: 13px;
+  }
+
+  .footer-links {
+    gap: 0;
+  }
+
+  .footer-links a {
+    padding: 16px 0;
+    border-bottom: 1px solid #282828;
+    font-size: 13px;
+  }
+
+  .footer-bottom {
+    gap: 15px;
+    font-size: 9px;
+  }
+
+  /* APP-LIKE BOTTOM NAVIGATION */
+
+  .mobile-bottom-nav {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 500;
+    padding: 8px 5px;
+    padding-bottom: calc(8px + env(safe-area-inset-bottom));
+    background: rgba(15, 15, 14, 0.97);
+    backdrop-filter: blur(22px);
+    border-top: 1px solid #383229;
+    box-shadow: 0 -10px 35px #0005;
+  }
+
+  .mobile-bottom-nav a {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    min-height: 52px;
+    color: #88847c;
+    font-size: 10px;
+    transition: color 0.25s ease;
+  }
+
+  .mobile-nav-icon {
+    width: 42px;
+    height: 30px;
+    display: grid;
+    place-items: center;
+    border-radius: 20px;
+    transition: background 0.25s ease;
+  }
+
+  .mobile-bottom-nav a.active {
+    color: var(--primary);
+  }
+
+  .mobile-bottom-nav a.active .mobile-nav-icon {
+    background: #d5b47720;
+  }
+
+  .mobile-bottom-nav a.active::before {
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: 30%;
+    width: 40%;
+    height: 2px;
+    background: var(--primary);
+    border-radius: 0 0 5px 5px;
+  }
+
+}
+
+/* ==========================================
+   SMALLER MOBILE SCREENS
+========================================== */
+
+@media screen and (max-width: 380px) {
+
+  .hero {
+    padding: 170px 5% 55px;
+  }
+
+  .hero-title {
+    font-size: 21vw;
+  }
+
+  .hero-description {
+    font-size: 13px;
+  }
+
+  .section {
+    padding: 50px 5%;
+  }
+
+  .section-heading h2 {
+    font-size: 43px;
+  }
+
+  .poetry-card {
+    padding: 20px;
+  }
+
+  .poetry-card h3.bengali {
+    font-size: 24px;
+  }
+
+  .music-intro {
+    grid-template-columns: 75px minmax(0, 1fr);
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .music-intro h3 {
+    font-size: 24px;
+  }
+
+  .mobile-bottom-nav a {
+    font-size: 9px;
+  }
+
+}
+
+/* ACCESSIBLE MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .hero-image,
+  .marquee-track,
+  .spinning-disc,
+  .scroll-indicator {
+    animation: none !important;
+  }
+
+}
